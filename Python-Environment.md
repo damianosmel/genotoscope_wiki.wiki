@@ -1,4 +1,4 @@
-# Installation Guide - Python Environment
+# Python Environment
 
 On a linux/unix machine do:
 
