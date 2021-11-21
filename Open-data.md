@@ -32,3 +32,5 @@ Then, follow the steps for the gnomAD data:
 
 * `mv gnomad.exomes.r2.1.1.sites.1.vcf.bgz gnomad.exomes.r2.1.1.sites.4.vcf.gz`
 * `mv gnomad.exomes.r2.1.1.sites.1.vcf.bgz.tbi gnomad.exomes.r2.1.1.sites.1.vcf.gz.tbi`
+
+gnomAD folder is now ready for GenOtoScope to successfully work.
