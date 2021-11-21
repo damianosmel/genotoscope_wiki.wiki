@@ -4,3 +4,7 @@
 * [Python Environment](https://github.com/damianosmel/genotoscope_wiki/wiki/Python-Environment)
 * [Open Data](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
 * [Code Repository](https://github.com/damianosmel/genotoscope_wiki/wiki/Download-Code-Repository)
+
+[How to run CLI](https://github.com/damianosmel/genotoscope_wiki/wiki/Running-CLI)
+* [genotoscope_annotate]
+* [genotoscope_classify]
