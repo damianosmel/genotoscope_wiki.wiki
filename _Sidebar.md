@@ -1,5 +1,6 @@
 [Home](https://github.com/damianosmel/genotoscope_wiki/wiki)
 
-[Installation Guide](https://github.com/damianosmel/genotoscope_wiki/wiki/Installation-Guide)
+[Installation Guide](https://github.com/damianosmel/genotoscope_wiki/wiki/Installation-Guide):
 * [Python Environment](https://github.com/damianosmel/genotoscope_wiki/wiki/Python-Environment)
 * [Open Data](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
+* [Code Repository](https://github.com/damianosmel/genotoscope_wiki/wiki/Download-Code-Repository)
