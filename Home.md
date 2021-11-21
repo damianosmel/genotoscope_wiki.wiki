@@ -3,7 +3,7 @@ GenOtoScope is a bioinformatics tool to classify the pathogenicity of variants a
 This wiki contains:
 * installation guide --> [installation section](https://github.com/damianosmel/genotoscope_wiki/wiki/Installation-Guide)
 * how to run command line interface (CLI) --> [CLI section](https://github.com/damianosmel/genotoscope_wiki/wiki/Running-CLI)
-* how to use the web interface --> [web section]()
+* how to use the web interface --> [web section](https://github.com/damianosmel/genotoscope_wiki/wiki/Using-the-Web-Interface)
 * how to re-create the annotation files --> [annotation section]()
 
 Follow along and enjoy using GenOtoScope!
