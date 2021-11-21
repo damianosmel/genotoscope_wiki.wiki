@@ -6,7 +6,7 @@ First, move the `genotoscope_data` folder outside the code repository folder.
 This folder should be placed in an **analysis root** where genotoscope_data subfolder and vcf and gsvar subfolder are found
 
 ## Open data
-For ClinVar and gnomAD and their versions March 2021 and Feb 2021 respectively the data are found in the `genotoscope_data` folder.
+For ClinVar (version March 2021) and UniProt (February 2021), the data are found in the `genotoscope_data` folder.
 
 
 Then, follow the steps for the gnomAD data:
