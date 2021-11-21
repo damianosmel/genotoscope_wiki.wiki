@@ -26,13 +26,13 @@ To run this command you need to install the megSAP in docker container.
 
 ## Example runs
 Given megSAP is installed in a docker with root path: /home/username/dockerspace and docker image id XYZ
-1. Annotate all vcf files in given folder: /home/username/example_vcfs and
+1. Annotate **all** vcf files in given folder: /home/username/example_vcfs and
 output folder: /home/username/example_vcfs_annotate
 
 
 `python3.7 genotoscope_annotate.py --input_variants /home/username/example_vcfs --output_path /home/username/example_vcfs_annotate --docker_root /megSAP --docker_root_host /home/username/dockerspace --docker_image_id XYZ --logging INFO > /home/username/annotate.out 2> /home/username/annotate.error`
 
-2. Annotate specific vcf file: /home/username/example_vcfs/example_vars.vcf and
+2. Annotate a **specific** vcf file: /home/username/example_vcfs/example_vars.vcf and
 output folder:/home/username/example_vcfs_annotate
 
 
