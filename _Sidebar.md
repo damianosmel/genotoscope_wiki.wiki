@@ -5,6 +5,6 @@
 * [Open Data](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
 * [Code Repository](https://github.com/damianosmel/genotoscope_wiki/wiki/Download-Code-Repository)
 
-[How to run CLI](https://github.com/damianosmel/genotoscope_wiki/wiki/Running-CLI)
+[How to run CLI](https://github.com/damianosmel/genotoscope_wiki/wiki/Running-CLI):
 * [genotoscope_annotate](https://github.com/damianosmel/genotoscope_wiki/wiki/How-to-run-genotoscope_annotate.py)
 * [genotoscope_classify](https://github.com/damianosmel/genotoscope_wiki/wiki/How-to-run-genotoscope_classify.py)
