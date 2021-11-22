@@ -1,7 +1,7 @@
 # How to update/download gnomAD
 
 ## VCF files
-Please follow the description at [Open data HowTo](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
+Please follow the description at [Installation Guide/Open data](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
 
 ## pLoF variants
 * Navigate to gnomAD [downloads](https://gnomad.broadinstitute.org/downloads)
