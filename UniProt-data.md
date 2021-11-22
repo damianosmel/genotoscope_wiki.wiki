@@ -23,3 +23,9 @@ Steps for conversion:
 
    Here the example for domains:
 `./liftOver /path2genotoscope_data/genotoscope_data/uniprot/uniprot_feb_2021/annotations/UP000005640_9606_domain.bed hg38ToHg19.over.chain.gz /path2genotoscope_data/genotoscope_data/uniprot/uniprot_feb_2021/UP000005640_9606_domain_hg19.bed /path2genotoscope_data/genotoscope_data/uniprot/uniprot_feb_2021/UP000005640_9606_domain_hg19_unlifted.bed -bedPlus=3`
+
+## Format bed files
+To have pybedtools utilities work without errors, during ACMG/AMP evidence examination, **all** lines in a bed file need to be of the **same** length of columns.
+
+* To do so, update the paths in the script `GenOtoScope/format_uniprot_beds.py`
+* Run the script for both domains and repeats bed files.
