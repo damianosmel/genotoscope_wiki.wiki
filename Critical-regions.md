@@ -2,7 +2,7 @@
 
 ## Recreate
 * Uncomment the respective code section and update paths in `GenOtoScope/create_beds4PVS1.py`
-* Run the updated script and two output files will be created on the subfolder `genotoscope_data/clinvar_version_uniprot_version`:
+* Run the updated script and two output files will be created on the subfolder `genotoscope_data/annotation_beds/clinvar_version_uniprot_version`:
 
   `critical_regions_pathogenic_probability.bed`
 
