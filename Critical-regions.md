@@ -1,8 +1,8 @@
 # How to recreate/update critical regions of proteins and critical regions without benign mutations
 
 ## Recreate
-* Uncomment the respective code and update paths in `GenOtoScope/create_beds4PVS1.py`
-* Run the updated script and two output files will be created on the selected subfolder of the `genotoscope_data`:
+* Uncomment the respective code section and update paths in `GenOtoScope/create_beds4PVS1.py`
+* Run the updated script and two output files will be created on the subfolder `genotoscope_data/clinvar_version_uniprot_version`:
 
   `critical_regions_pathogenic_probability.bed`
 
