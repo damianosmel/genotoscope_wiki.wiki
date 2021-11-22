@@ -1,4 +1,4 @@
-# How to download ClinVar data
+# How to update/download ClinVar data
 
 ## VCF and index files
 * Navigate to ClinVar [downloads](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh37/) for GRCh37
