@@ -13,7 +13,7 @@ To run this command you need to install the megSAP in docker container.
 
 ## Add in bashrc
 * Add in ~.bashrc: `export PYTHONPATH="path2repository/GenOtoScope:$PYTHONPATH"`
-* Activate .bashrc: `source .bashrc`
+* Activate ~.bashrc: `source ~.bashrc`
 
 ## Options
 * `-h, --help`            show this help message and exit
@@ -36,4 +36,4 @@ output folder: /home/username/example_vcfs_annotate
 output folder:/home/username/example_vcfs_annotate
 
 
-`python3.7 genotoscope_annotate.py --input_variants /home/melidis/example_vcfs/example_vars.vcf --output_path /home/melidis/hearing_genomics/example_vcfs_annotate --docker_root /megSAP --docker_root_host /home/username/dockerspace --docker_image_id XYZ --logging INFO > /home/melidis/hearing_genomics/annotate_single_file.out 2> /home/melidis/hearing_genomics/annotate_single_file.error`
+`python3.7 genotoscope_annotate.py --input_variants /home/username/example_vcfs/example_vars.vcf --output_path /home/username/example_vcfs_annotate --docker_root /megSAP --docker_root_host /home/username/dockerspace --docker_image_id XYZ --logging INFO > /home/username/annotate_single_file.out 2> /home/username/annotate_single_file.error`
