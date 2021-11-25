@@ -18,9 +18,9 @@ On a linux/unix machine do:
 
 4. Install pyvcf and pybedtools through conda:
 
-   `conda install pybedtools==0.8.2`
-
    `conda install pyvcf==0.6.8`
+
+   `conda install pybedtools==0.8.2`
 
 5. Install all other requirements through pip3:
 
