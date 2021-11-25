@@ -3,7 +3,7 @@
 [Installation Guide](https://github.com/damianosmel/genotoscope_wiki/wiki/Installation-Guide):
 1. [Code Repository](https://github.com/damianosmel/genotoscope_wiki/wiki/Download-Code-Repository)
 2. [Python Environment](https://github.com/damianosmel/genotoscope_wiki/wiki/Python-Environment)
-3. [Organize folders](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
+3. [Organize folders before run](https://github.com/damianosmel/genotoscope_wiki/wiki/Organizing-folders)
 
 
 [How to run CLI](https://github.com/damianosmel/genotoscope_wiki/wiki/Running-CLI):
