@@ -24,3 +24,5 @@ Annotations data:
 * [Critical regions](https://github.com/damianosmel/genotoscope_wiki/wiki/Critical-regions)
 * [Clinical significant exons](https://github.com/damianosmel/genotoscope_wiki/wiki/Clinical-significant-exons)
 * [HL-relevant transcripts](https://github.com/damianosmel/genotoscope_wiki/wiki/HL-relevant-transcripts)
+
+[Explain input & output for example variants](https://github.com/damianosmel/genotoscope_wiki/wiki/Toy-dataset)
