@@ -16,13 +16,13 @@ On a linux/unix machine do:
 
    `conda config --add channels conda-forge`
 
-4. Install pyvcf and pybedtools through conda (*):
+4. Install pyvcf and pybedtools through conda:
 
    `conda install pybedtools==0.8.2`
 
    `conda install pyvcf==0.6.8`
 
-5. Install all other requirements through pip3 (*):
+5. Install all other requirements through pip3:
 
    `pip3 install -r genotoscope_env_requirements.txt`
 
