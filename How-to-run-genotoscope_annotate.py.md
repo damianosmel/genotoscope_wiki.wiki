@@ -17,8 +17,8 @@ To run this command you need to install the megSAP in docker container.
 
 ## Options
 * `-h, --help`            show this help message and exit
-* `--input_variants` `INPUT_VARIANTS` |String| Absolute path to patients variants or single file path with variants`
-* `--output_path` `OUTPUT_PATH` |String| Absolute path to output directory (it will be created, if not existing)`
+* `--input_variants` `INPUT_VARIANTS` |String| Absolute path to patients variants or single file path with variants
+* `--output_path` `OUTPUT_PATH` |String| Absolute path to output directory (it will be created, if not existing)
 * `--docker_root` `DOCKER_ROOT` |String| Name of mounted docker root directory
 *  `--docker_root_host` `DOCKER_ROOT_HOST` |String| Absolute path to docker directory in host
 *  `--docker_image_id` `DOCKER_IMAGE_ID` |String| Configured docker image ID
