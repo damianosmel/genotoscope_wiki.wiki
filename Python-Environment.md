@@ -26,5 +26,8 @@ On a linux/unix machine do:
 
    `pip3 install -r genotoscope_env_requirements.txt`
 
+6. **Only once**, download the data for ensembl 75 version (GRCh37) needed to use pyensembl:
+
+   `pyensembl install --release 75 --species human`
 
 To deactivate the environment use: `conda deactivate`
