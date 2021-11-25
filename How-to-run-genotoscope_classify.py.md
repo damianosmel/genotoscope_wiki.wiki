@@ -15,7 +15,7 @@ genotoscope_classify needs a parameter `analysis_root`. The user should specify 
 
 ## Settings file
 Move settings file `genotoscope_local.yaml` outside GenOtoScope repository root folder.
-Then update the path in the file to reflect the paths of the annotation and open data, needed for genotoscope_classify to run.
+Then update the path in the file to reflect the paths of the annotation and open data, needed for `genotoscope_classify.py` to run.
 
 ## Add in bashrc
 (If not already done for the genotoscope_annotate.py)
@@ -40,7 +40,7 @@ Then update the path in the file to reflect the paths of the annotation and open
 
    **output folder:** /home/username/example_gsvars_classify.
 
-`python3.7 genotoscope_classify.py --analysis_root /home/username/analysis --input_variants /home/username/example_gsvars --output_path /home/username/example_gsvars_classify --settings_file /home/username/analysis/genotoscope_server.yaml --filter_HL_genes 0 --min_pathogenicity 0.49 --logging INFO --threads 1`
+   `python3.7 genotoscope_classify.py --analysis_root /home/username/analysis --input_variants /home/username/example_gsvars --output_path /home/username/example_gsvars_classify --settings_file /home/username/analysis/genotoscope_server.yaml --filter_HL_genes 0 --min_pathogenicity 0.49 --logging INFO --threads 1`
 
 2. Classify a **single** GSvar file: /home/username/example_gsvars/example_gsvar.GSvar,
 
@@ -48,5 +48,5 @@ Then update the path in the file to reflect the paths of the annotation and open
 
    **output folder:** /home/username/example_gsvars_classify.
 
-`python3.7 genotoscope_classify.py --analysis_root /home/username/analysis --input_variants /home/username/example_gsvars/example_gsvar.GSvar --output_path /home/username/example_gsvars_classify --settings_file /home/username/analysis/genotoscope_server.yaml --filter_HL_genes 0 --min_pathogenicity 0.49 --logging INFO --threads 1`
+   `python3.7 genotoscope_classify.py --analysis_root /home/username/analysis --input_variants /home/username/example_gsvars/example_gsvar.GSvar --output_path /home/username/example_gsvars_classify --settings_file /home/username/analysis/genotoscope_server.yaml --filter_HL_genes 0 --min_pathogenicity 0.49 --logging INFO --threads 1`
 
