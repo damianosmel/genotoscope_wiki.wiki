@@ -1,9 +1,10 @@
 [Home](https://github.com/damianosmel/genotoscope_wiki/wiki)
 
 [Installation Guide](https://github.com/damianosmel/genotoscope_wiki/wiki/Installation-Guide):
-* [Python Environment](https://github.com/damianosmel/genotoscope_wiki/wiki/Python-Environment)
-* [Open Data](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
-* [Code Repository](https://github.com/damianosmel/genotoscope_wiki/wiki/Download-Code-Repository)
+1. [Code Repository](https://github.com/damianosmel/genotoscope_wiki/wiki/Download-Code-Repository)
+2. [Python Environment](https://github.com/damianosmel/genotoscope_wiki/wiki/Python-Environment)
+3. [Organize folders](https://github.com/damianosmel/genotoscope_wiki/wiki/Open-data)
+
 
 [How to run CLI](https://github.com/damianosmel/genotoscope_wiki/wiki/Running-CLI):
 * [genotoscope_annotate](https://github.com/damianosmel/genotoscope_wiki/wiki/How-to-run-genotoscope_annotate.py)
