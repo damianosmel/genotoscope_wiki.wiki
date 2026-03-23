@@ -2,7 +2,6 @@
 
 To download the GenOtoScope repository do:
 
-`git clone git@github.com:damianosmel/X`
+`git clone git@github.com:damianosmel/GenOtoScope`
 
 
-The code repository _X_ will be available soon.
